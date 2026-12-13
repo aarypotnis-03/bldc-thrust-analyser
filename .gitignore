@@ -22,7 +22,8 @@ htmlcov/
 logs/
 *.log
 
-# Arduino build artifacts
+# Arduino & PlatformIO build artifacts
+.pio/
 *.hex
 *.elf
 *.bin
