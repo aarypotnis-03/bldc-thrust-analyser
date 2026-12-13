@@ -1,0 +1,20 @@
+{
+    "mode": "Wi-Fi WebSocket",
+    "ip": "192.168.4.1",
+    "port": 81,
+    "com_port": "COM4",
+    "baud": 115200,
+    "watchdog": 4000,
+    "interval": 100,
+    "max_throttle_pct": 100,
+    "max_power": 600.0,
+    "theme": "Classic Light",
+    "auto_logging": false,
+    "voltage_offset": -0.985,
+    "voltage_scale": 1.0,
+    "current_offset": -0.68,
+    "current_scale": 1.0,
+    "thrust_offset": 0.0,
+    "thrust_scale": 1.0,
+    "reverse_thrust": true
+}
